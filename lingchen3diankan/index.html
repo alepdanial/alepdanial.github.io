@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>凌晨3点看大片_深夜观影指南_3点电影推荐</title>
+<meta name="description" content="凌晨3点看大片，专注深夜观影体验。精选3点电影推荐、深夜观影指南与凌晨3点看大片影单，陪你安静看完一部好电影。">
+<meta name="keywords" content="凌晨3点看大片,深夜观影指南,3点电影推荐,凌晨电影">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="凌晨3点看大片_深夜观影指南_3点电影推荐">
+<meta property="og:description" content="凌晨3点看大片，专注深夜观影体验。精选3点电影推荐与深夜观影指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#101828;
+  --ink-2:#1d2939;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --primary:#2c4bff;
+  --primary-2:#5d75ff;
+  --accent:#ff5a7a;
+  --gold:#f2b544;
+  --line:#dfe3ee;
+  --muted:#5a6478;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(16,24,40,.08);
+  --shadow-lg:0 24px 60px rgba(16,24,40,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:6px}
+::selection{background:var(--primary);color:#fff}
+
+/* ---------- 顶部进度与导航 ---------- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--primary),var(--accent));z-index:999;transition:width .12s linear}
+.site-header{
+  position:sticky;top:0;z-index:120;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#8ea2ff,var(--primary));
+  box-shadow:0 0 0 4px rgba(44,75,255,.14);
+}
+.logo em{font-style:normal;color:var(--primary)}
+.menu-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  width:42px;height:42px;border-radius:12px;align-items:center;justify-content:center;
+}
+.menu-toggle span{display:block;position:relative}
+.menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{
+  width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;
+}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.menu-toggle[aria-expanded="true"] span{background:transparent}
+.menu-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.nav-list{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .85rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);transition:.2s;
+}
+.nav-list a:hover{background:#eef1ff;color:var(--primary)}
+.nav-list a.active{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(44,75,255,.32)}
+
+/* ---------- 通用容器 ---------- */
+.container{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+section{padding:clamp(3rem,6vw,5.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--primary);background:#eaeeff;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.2rem)}
+.section-head p{color:var(--muted);margin:0}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#eef1ff;overflow:hidden;
+  padding:clamp(3.5rem,8vw,7rem) 0 clamp(3rem,6vw,6rem);
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(93,117,255,.55),transparent 60%),
+    radial-gradient(900px 500px at 0% 110%,rgba(255,90,122,.35),transparent 60%),
+    linear-gradient(160deg,#0b1230 0%,#161d3f 45%,#1c2350 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(circle at 20% 30%,rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:36px 36px;opacity:.6;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center;
+}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.5px;margin-bottom:1rem}
+.hero h1 span{color:var(--gold)}
+.hero .lead{color:#c3cbec;font-size:clamp(1rem,1.4vw,1.12rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;box-shadow:0 12px 28px rgba(44,75,255,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(44,75,255,.5)}
+.btn-ghost{border-color:rgba(255,255,255,.32);color:#e7ebff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:clamp(1.4rem,2.6vw,1.9rem);color:#fff}
+.hero-stats span{font-size:.85rem;color:#9fabd4}
+.hero-visual{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16);
+  aspect-ratio:4/3;background:#0d1430;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(9,14,34,.72);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:.9rem 1.1rem;
+  display:flex;align-items:center;gap:.8rem;
+}
+.hero-badge .pulse{width:9px;height:9px;border-radius:50%;background:#46e08a;box-shadow:0 0 0 5px rgba(70,224,138,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(70,224,138,0)}}
+.hero-badge small{color:#9fabd4;display:block;font-size:.76rem}
+.hero-badge strong{font-size:.95rem}
+
+/* ---------- 筛选片单 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  padding:.5rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-1px)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.8,.3,1),box-shadow .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde3f4}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.07)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(16,24,40,.78);color:#fff;
+  font-size:.72rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.4rem}
+.card-body p{color:var(--muted);font-size:.92rem;margin:0 0 .9rem}
+.card-meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#eef2ff;border:1px solid transparent;
+  color:var(--primary);padding:.35rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  transition:.2s;
+}
+.like-btn:hover{background:#dfe6ff;transform:translateY(-1px)}
+.like-btn.liked{background:var(--accent);color:#fff}
+.save-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);color:var(--muted);
+  padding:.35rem .8rem;border-radius:999px;font-size:.82rem;transition:.2s;
+}
+.save-btn:hover{border-color:var(--primary);color:var(--primary)}
+.save-btn.saved{background:var(--gold);border-color:var(--gold);color:#3a2a00}
+
+/* ---------- 时间轴 ---------- */
+.timeline{position:relative;padding-left:1.8rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 2rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.42rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--primary);
+}
+.timeline h3{font-size:1.08rem;margin-bottom:.3rem}
+.timeline .time{font-size:.8rem;color:var(--primary);font-weight:700;letter-spacing:1px}
+.timeline p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* ---------- 双栏内容 ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.figure-card{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.figure-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.figure-card figcaption{
+  position:absolute;bottom:0;left:0;right:0;padding:1.4rem;
+  background:linear-gradient(to top,rgba(8,12,30,.86),transparent);color:#e8ecff;font-size:.86rem
+}
+.rich-text p{color:var(--ink-2)}
+.rich-text h3{font-size:1.15rem;margin-top:1.6rem}
+
+/* ---------- 夜间提示卡 ---------- */
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.tip{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:.28s;
+}
+.tip:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d3ff}
+.tip .icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6eaff,#f6e8ff);font-size:1.3rem;margin-bottom:.9rem;
+}
+.tip h3{font-size:1.02rem;margin-bottom:.4rem}
+.tip p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* ---------- 文章列表 ---------- */
+.article-list{display:grid;gap:1.2rem}
+.article-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.28s;
+}
+.article-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c9d3ff}
+.article-item img{border-radius:12px;height:100%;min-height:104px;object-fit:cover}
+.article-item h3{font-size:1.06rem;margin-bottom:.35rem}
+.article-item p{color:var(--muted);font-size:.92rem;margin:0 0 .7rem}
+.article-foot{display:flex;align-items:center;gap:.9rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.tag{background:#eef1ff;color:var(--primary);padding:.15rem .65rem;border-radius:999px;font-weight:600}
+.link-btn{
+  background:none;border:none;padding:0;color:var(--primary);font-weight:600;font-size:.82rem;
+}
+.link-btn:hover{text-decoration:underline}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:880px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.2rem;transition:.25s;
+}
+.faq details[open]{border-color:#b9c5ff;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.95rem 0;list-style:none;display:flex;align-items:center;gap:.7rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";width:24px;height:24px;flex:0 0 24px;border-radius:8px;background:#eef1ff;color:var(--primary);
+  display:grid;place-items:center;font-weight:700;transition:.25s;
+}
+.faq details[open] summary::before{content:"−";background:var(--primary);color:#fff}
+.faq .answer{color:var(--muted);padding:0 0 1rem 2.9rem;font-size:.94rem}
+
+/* ---------- 订阅/CTA ---------- */
+.cta{
+  border-radius:26px;padding:clamp(2rem,5vw,3.4rem);color:#eef1ff;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#141d44,#2a2f6b 55%,#3c2a55);
+  box-shadow:var(--shadow-lg);
+}
+.cta::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;right:-90px;top:-110px;
+  background:radial-gradient(circle,rgba(255,90,122,.55),transparent 70%);
+}
+.cta-inner{position:relative;z-index:2;max-width:640px}
+.cta h2{font-size:clamp(1.5rem,3vw,2.1rem);color:#fff}
+.cta p{color:#c3cbec}
+.subscribe{display:flex;gap:.7rem;margin-top:1.5rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 240px;min-width:0;padding:.85rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.subscribe input::placeholder{color:#9fabd4}
+.subscribe input:focus{outline:2px solid var(--gold);border-color:transparent}
+.form-msg{margin-top:.8rem;font-size:.88rem;color:var(--gold);min-height:1.2em}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0b1230;color:#a9b3d4;padding:3.4rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:1rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.footer-about p{font-size:.9rem;max-width:30em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* ---------- 悬浮控件 ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:14px;border:none;
+  background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:0 12px 26px rgba(44,75,255,.42);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;z-index:110;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:#1f39d6}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{order:-1;aspect-ratio:16/10}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:flex}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:.6rem 1rem 1rem;gap:.2rem;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(16,24,40,.12);
+    display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.75rem .9rem}
+  .article-item{grid-template-columns:1fr}
+  .article-item img{height:170px}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .faq .answer{padding-left:0}
+}
+@media (max-width:420px){
+  .nav-wrap{padding:.6rem .9rem}
+  .container{padding:0 .95rem}
+  .like-btn,.save-btn{padding:.3rem .65rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"凌晨3点看大片",
+  "alternateName":"深夜观影指南",
+  "url":"https://www.morning3movie.example/",
+  "description":"凌晨3点看大片，专注深夜观影体验，提供3点电影推荐与深夜观影指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.morning3movie.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"凌晨3点看大片",
+  "url":"https://www.morning3movie.example/",
+  "logo":"https://www.morning3movie.example/logo.png",
+  "description":"以深夜观影为核心的影单与指南站点，专注凌晨3点看大片的选片方法、片单结构与夜间观看建议。",
+  "foundingDate":"2021-06-18",
+  "sameAs":["https://www.morning3movie.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo" aria-label="凌晨3点看大片 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>凌晨<em>3点</em>看大片</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#films">深夜片单</a></li>
+        <li><a href="#rhythm">3点节奏</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#tips">夜间细节</a></li>
+        <li><a href="#journal">影评手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">深夜观影 · 安静的一小时半</span>
+        <h1>凌晨3点看大片，<span>让深夜成为好电影的放映厅</span></h1>
+        <p class="lead">当城市安静下来，屏幕里的世界反而更清晰。这里整理适合<strong>凌晨3点看大片</strong>的片单、节奏与观看方式，帮助你在夜里挑到不吵、不碎、看得下去的一部片。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看深夜片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>精选夜间片单条目</span></div>
+          <div><b>9</b><span>类深夜情绪分类</span></div>
+          <div><b>4.8</b><span>读者夜间体验评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="深夜客厅里亮着的屏幕与安静的观看氛围" width="1200" height="900" loading="eager">
+        <div class="hero-badge">
+          <span class="pulse" aria-hidden="true"></span>
+          <div><small>当前夜间时段</small><strong>03:00 · 适合长镜头与低台词影片</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片单筛选 -->
+  <section id="films">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FILM LIST</span>
+        <h2>3点电影推荐：按情绪挑一部</h2>
+        <p>凌晨三点看片，情绪比类型更重要。下面的片单可按标签筛选，也可以直接按需求搜索片名或关键词。每一张卡片里的内容都围绕夜间观看的注意力曲线做了调整。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按深夜情绪筛选片单">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="剧情">沉静剧情</button>
+        <button class="chip" data-tag="科幻">科幻长镜头</button>
+        <button class="chip" data-tag="冒险">冒险大片</button>
+        <button class="chip" data-tag="动作">强节奏动作</button>
+        <button class="chip" data-tag="治愈">夜归治愈</button>
+        <button class="chip" data-tag="悬疑">悬疑解密</button>
+      </div>
+
+      <div class="card-grid" id="filmGrid">
+        <article class="card" data-tag="剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="夜色中的长镜头公路画面，适合凌晨3点看大片的沉静剧情片" loading="lazy" width="800" height="500">
+            <span class="card-tag">沉静剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜的第七小时》</h3>
+            <p>三段城市夜景拼接的长片，台词很少，适合凌晨时段让画面主导情绪。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="深空星云画面，对应凌晨3点看大片中的科幻长镜头片单" loading="lazy" width="800" height="500">
+            <span class="card-tag">科幻长镜头</span>
+          </div>
+          <div class="card-body">
+            <h3>《零度轨道》</h3>
+            <p>慢速推进的太空叙事，配乐克制，深夜看更容易进入失重般的专注。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="214">♥ <span>214</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="冒险">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="雪山与夜行者的冒险大片画面，作为凌晨3点看大片推荐" loading="lazy" width="800" height="500">
+            <span class="card-tag">冒险大片</span>
+          </div>
+          <div class="card-body">
+            <h3>《越过雪线》</h3>
+            <p>高海拔救援故事，风景镜头密度高，深夜观看有强烈的空间开阔感。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="176">♥ <span>176</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="电影放映机的光束，代表凌晨3点看大片里的强节奏动作片" loading="lazy" width="800" height="500">
+            <span class="card-tag">强节奏动作</span>
+          </div>
+          <div class="card-body">
+            <h3>《末班信号》</h3>
+            <p>九十分钟追逐线，剪辑密集，适合想用强节奏压住困意的凌晨三小时。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="302">♥ <span>302</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=70" alt="夜里停靠的汽车与路灯，对应凌晨3点看大片的夜归治愈片单" loading="lazy" width="800" height="500">
+            <span class="card-tag">夜归治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>《回家的第十二站》</h3>
+            <p>夜间公交与便利店的故事，温度刚好，适合看完直接入睡的收尾片。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="145">♥ <span>145</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="雨夜街道与灯光，适合凌晨3点看大片的悬疑解密影片" loading="lazy" width="800" height="500">
+            <span class="card-tag">悬疑解密</span>
+          </div>
+          <div class="card-body">
+            <h3>《雨声证词》</h3>
+            <p>低照度镜头与音效细节密集，建议戴耳机，凌晨的声音层次最清楚。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="189">♥ <span>189</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterEmpty" style="display:none;color:var(--muted);margin-top:1.4rem">当前没有匹配的片单，试试切换到「全部」标签。</p>
+    </div>
+  </section>
+
+  <!-- 3点节奏 -->
+  <section id="rhythm" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">RHYTHM</span>
+        <h2>凌晨3点看大片的节奏安排</h2>
+        <p>深夜观影最大的挑战不是片子不好，而是注意力在某个节点突然滑落。把观看过程拆成几个小阶段，会比一次性硬撑更稳。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="time">03:00 · 入场</span>
+          <h3>先让画面接管情绪</h3>
+          <p>从明亮界面切到低亮度环境，给眼睛十到十五秒适应时间。此时不要急着看剧情复杂的大片，用开场长镜头或环境声铺底，帮助大脑从清醒模式过渡到沉浸模式。</p>
+        </li>
+        <li>
+          <span class="time">03:20 · 建立期待</span>
+          <h3>确认主线动机</h3>
+          <p>凌晨三点的耐心有限，一部适合此时观看的大片通常在前二十分钟就把核心目标讲清楚：人物要去哪里、要躲避什么、要找回什么。动机明确，后续的每一次推进都会被放大。</p>
+        </li>
+        <li>
+          <span class="time">03:50 · 中段变速</span>
+          <h3>允许自己停下来喝口水</h3>
+          <p>中段往往是最容易走神的区间。把饮料、耳机音量、坐姿在此时调整一次，反而比硬看完更有续集感。深夜看大片不追求一次到底，允许一两次短暂停顿。</p>
+        </li>
+        <li>
+          <span class="time">04:30 · 情绪落点</span>
+          <h3>选择留白的结局</h3>
+          <p>好的夜间片单通常不在结尾上做爆炸性处理，而是留出呼吸感。留白能让影片的情绪在睡着前继续发酵，这也是很多人第二天仍记得那部片子的原因。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide">
+    <div class="container two-col">
+      <figure class="figure-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=1000&q=70" alt="夜间室内暖光下的观影座位与屏幕布置，深夜观影指南示意图" loading="lazy" width="1000" height="750">
+        <figcaption>深夜观影指南：低亮度环境 + 分离式耳机 + 一次短停顿，是凌晨3点看大片的三个基础条件。</figcaption>
+      </figure>
+      <div class="rich-text">
+        <span class="eyebrow">GUIDE</span>
+        <h2>深夜观影指南：怎样在凌晨三点看完整部片</h2>
+        <p>凌晨3点看大片，环境比片源更容易被忽略。把房间光线调到只留屏幕与一盏低位暖光，屏幕亮度降低两档，眼睛的疲劳会明显减轻。若使用投影，建议避开正对白色墙面的高反差画面。</p>
+        <p>声音是深夜的隐形主角。外放会损失大量低频细节，也会打扰已休息的家人；一副佩戴舒适的半入耳耳机，能在低音量下保留对白清晰度，同时让配乐的空间感完整保留下来。</p>
+        <h3>片源选择的三个判断</h3>
+        <p>第一看时长：九十分钟到两小时最稳，超过两小时半的片子尽量安排在周末。第二看台词密度：字幕密集、节奏跳跃的喜剧更适合白天。第三看画面亮度：大面积高光与快速闪烁的段落，在夜里容易造成视觉压力。</p>
+        <h3>困意出现时的处理</h3>
+        <p>不要在剧情高潮前强行加速播放。把影片拆成上下两个观看段，在下一个自然转场暂停，做一次简单的拉伸。这种分段观看并不破坏体验，反而让第二段更容易进入。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 夜间细节 -->
+  <section id="tips" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NIGHT DETAILS</span>
+        <h2>凌晨3点看大片，别忽略这些夜间细节</h2>
+        <p>这些细节看起来零碎，却直接决定了深夜这部片子是看得舒服，还是看完更累。</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip">
+          <div class="icon" aria-hidden="true">🔅</div>
+          <h3>亮度与对比度</h3>
+          <p>夜间观看建议把对比度略降，避免暗部细节全部被压成黑块。深色场景里有层次，人的注意力才能维持更久。</p>
+        </div>
+        <div class="tip">
+          <div class="icon" aria-hidden="true">🎧</div>
+          <h3>低音量高保真</h3>
+          <p>用低音量听清楚对白，比开大音量更保护耳朵。深夜的净环境本身就放大了细节，不必靠音量堆叠。</p>
+        </div>
+        <div class="tip">
+          <div class="icon" aria-hidden="true">🛋️</div>
+          <h3>坐姿与距离</h3>
+          <p>屏幕保持在视线略下方，距离约两米。半躺姿态容易让人迅速入睡，端坐或轻微后靠更适合完整看完一部片。</p>
+        </div>
+        <div class="tip">
+          <div class="icon" aria-hidden="true">⏸️</div>
+          <h3>短片头，长情绪</h3>
+          <p>选片时优先考虑开场直接进入情境的作品。凌晨的注意力成本高，铺垫过长的片头很容易把情绪磨掉。</p>
+        </div>
+        <div class="tip">
+          <div class="icon" aria-hidden="true">💧</div>
+          <h3>补水与咖啡因</h3>
+          <p>凌晨时段避免大量咖啡因，温水或淡茶更合适。水分过多又会打断观看，控制在一小杯即可。</p>
+        </div>
+        <div class="tip">
+          <div class="icon" aria-hidden="true">🌙</div>
+          <h3>看完后的过渡</h3>
+          <p>片尾字幕不必看完。关屏后留三分钟静坐，让视觉适应黑暗，再起身活动，第二天的不适感会轻很多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影评手记 -->
+  <section id="journal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">JOURNAL</span>
+        <h2>影评手记：关于深夜与银幕的观察</h2>
+        <p>把凌晨看片的经验整理成短文，记录那些只有在这个时段才成立的感受与选择。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="电影胶片与剪辑台细节，深夜观影手记配图" loading="lazy" width="600" height="400">
+          <div>
+            <h3>为什么长镜头在凌晨更容易被看完</h3>
+            <p>白天看长镜头，总有一种想快进的冲动；夜里看，视线反而愿意跟着摄影机走完一整条街。原因很直接：夜间外部刺激减少，耐心变得廉价，画面本身就成了主角。</p>
+            <div class="article-foot">
+              <span class="tag">长镜头</span>
+              <span>2026-11-28</span>
+              <button class="link-btn copy-link" data-title="为什么长镜头在凌晨更容易被看完">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="夜间影院座椅与银幕的光，深夜观影体验评论配图" loading="lazy" width="600" height="400">
+          <div>
+            <h3>深夜影院的散场空气与居家观看的差别</h3>
+            <p>在影院里，凌晨散场时走廊的灯会让人产生短暂的失重感；在家看，少的是这段公共空间体验，多的是可控的亮度与随时可停的自由。两种方式没有高下，只是适合不同的片型。</p>
+            <div class="article-foot">
+              <span class="tag">体验</span>
+              <span>2026-11-19</span>
+              <button class="link-btn copy-link" data-title="深夜影院的散场空气与居家观看的差别">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=600&q=70" alt="黑暗中屏幕投下的光影，代表凌晨3点看大片的选择方法" loading="lazy" width="600" height="400">
+          <div>
+            <h3>凌晨三点，如何用一分钟决定看哪部片</h3>
+            <p>先看年份与时长，再看开场两分钟的画面亮度。如果开场是安静的环境空镜，说明节奏克制；如果开场即是对白密集的信息轰炸，那更适合白天的精力水平。</p>
+            <div class="article-foot">
+              <span class="tag">选片</span>
+              <span>2026-11-06</span>
+              <button class="link-btn copy-link" data-title="凌晨三点，如何用一分钟决定看哪部片">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=70" alt="地球夜景与太空视角，深夜科幻大片手记配图" loading="lazy" width="600" height="400">
+          <div>
+            <h3>科幻片为什么在夜里更有说服力</h3>
+            <p>科幻依赖想象力的接受度，而夜里正是想象最容易被接受的时段。宇宙、机械、静默的空间，在凌晨的安静里会比白天显得更真实，也更容易留下余味。</p>
+            <div class="article-foot">
+              <span class="tag">科幻</span>
+              <span>2026-10-27</span>
+              <button class="link-btn copy-link" data-title="科幻片为什么在夜里更有说服力">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于凌晨3点看大片的常见问答</h2>
+        <p>点击任意问题即可展开答案，内容围绕夜间观影的实际问题整理。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>凌晨3点看大片真的比白天更投入吗？</summary>
+          <div class="answer">外部干扰减少、环境声音下降，注意力更容易集中。前提是环境亮度、音量和坐姿调整到位，同时避开信息密度过高的片型。</div>
+        </details>
+        <details>
+          <summary>深夜观影应该选多长的电影？</summary>
+          <div class="answer">九十分钟到一百二十分钟是最稳的区间。超过两小时的影片建议安排在周末或可以补觉的次日，避免睡眠被压缩得太厉害。</div>
+        </details>
+        <details>
+          <summary>看片时容易困，有什么办法？</summary>
+          <div class="answer">优先选择画面亮度稳定、台词节奏清楚的影片，把房间温度略微调低，并在中段安排一次自然转场的短暂停顿，比强行提振更有效。</div>
+        </details>
+        <details>
+          <summary>深夜看悬疑片会不会影响入睡？</summary>
+          <div class="answer">部分观众会因情绪刺激难以入睡。可以准备一部节奏缓慢、结尾温暖的作品作为收尾，或者在片尾字幕阶段做几分钟静坐过渡。</div>
+        </details>
+        <details>
+          <summary>手机、平板还是投影更合适？</summary>
+          <div class="answer">小屏便于近距离、低音量观看；投影更适合有独立空间的环境。无论哪种方式，都需要降低亮度和蓝光比例，保护眼睛舒适度。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div class="cta-inner">
+          <h2>每周夜场片单，准时送到你的邮箱</h2>
+          <p>我们会把适合凌晨3点看大片的片目、时长建议与情绪标签整理成一封短邮件。不催促，不打扰，只在周末的夜里出现。</p>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <label for="email" class="sr-only" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="email" name="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+            <button type="submit" class="btn btn-primary">订阅夜场片单</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>凌晨3点看大片</h4>
+        <p>一个围绕深夜观影的独立站点，持续整理适合凌晨3点看大片的片单、深夜观影指南与3点电影推荐，让夜里的一小时半更值得。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#films">深夜片单</a></li>
+          <li><a href="#rhythm">3点节奏</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#tips">夜间细节</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#films">沉静剧情</a></li>
+          <li><a href="#films">科幻长镜头</a></li>
+          <li><a href="#films">冒险大片</a></li>
+          <li><a href="#journal">影评手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#guide">夜间观看建议</a></li>
+          <li><a href="#faq">片单更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 凌晨3点看大片 · 深夜观影内容整理</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 阅读进度条 */
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  updateProgress();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（当前区块） */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var emptyTip = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.getAttribute('data-tag');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (tag === 'all') || (card.getAttribute('data-tag') === tag);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已标记喜欢《' + btn.closest('.card').querySelector('h3').textContent.replace(/[《》]/g,'') + '》' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      var title = btn.closest('.card').querySelector('h3').textContent.replace(/[《》]/g,'');
+      showToast(saved ? '已加入你的深夜片单：' + title : '已从片单移除：' + title);
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#journal';
+      var title = btn.getAttribute('data-title') || '影评手记';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('已复制《' + title + '》链接');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('已复制链接：' + url);
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      msg.style.color = '#ffb3c2';
+      return;
+    }
+    msg.textContent = '订阅成功！下一期夜场片单将在周末凌晨送达 ' + email;
+    msg.style.color = '#f2b544';
+    form.reset();
+    showToast('已成功订阅夜场片单');
+  });
+
+  /* 回顶按钮显示与滚动 */
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 420);
+      ticking = false;
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
